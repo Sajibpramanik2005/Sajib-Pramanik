@@ -1,0 +1,6 @@
+{
+  "name": "HaqDar — Civic Scheme & Legal Aid Navigator",
+  "description": "Voice-first, multilingual Indian government welfare scheme and free legal aid navigator with document OCR auto-fill and offline-ready checklists.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
